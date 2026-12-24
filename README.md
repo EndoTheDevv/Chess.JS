@@ -1,19 +1,22 @@
 # Chess
 
-This repository provides two ways to open the Chess web app. Both load the game from the same hosted game script, so the game itself is not copied into this repository.
+This repository provides two ways to open the Chess web app. Both load the game from the same hosted game script; the game itself is not copied into this repository.
 
-## Chromebook and school laptop
+## Chromebook and school laptop: download and run the HTML file
 
-1. Open the repository's **Settings** tab on GitHub.
-2. Open **Pages** in the left sidebar.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and the `/ (root)` folder, then save.
-5. Wait for GitHub Pages to publish the site.
-6. Open:
+You do **not** need GitHub Pages or a website deployment.
 
-   https://endothedevv.github.io/Chess.JS/
+1. Open the repository's **Code** tab.
+2. Open `index.html`.
+3. Press **Raw** (or open the raw file view).
+4. Download/save the page as `index.html`. Make sure it keeps the `.html` extension, not `.txt`.
+5. Open the Chromebook **Files** app and find the downloaded `index.html`.
+6. Double-click it, or right-click and choose **Open with Chrome**.
+7. The Chess page should load. You can bookmark the local file in Chrome for easier access.
 
-Bookmark that page for quicker access. If your school network blocks GitHub Pages or the game host, the page may not load.
+If Chrome refuses to open the file, try opening Chrome and pressing **Ctrl+O**, then selecting the downloaded `index.html`.
+
+The HTML file is only a small launcher. It loads the actual game from the Supabase script URL inside the file, so the device still needs an internet connection and access to that service. Some school devices may block local HTML files or the game host.
 
 ## School iPad: install the bookmarklet
 
@@ -33,10 +36,10 @@ If Safari blocks the new tab, allow pop-ups if that setting is available, then t
 
 ## Files
 
-- `index.html` — browser entry page for Chromebooks and laptops.
-- `manifest.json` — basic web app manifest.
+- `index.html` — launcher page to download and open on Chromebooks and laptops.
+- `manifest.json` — basic web app manifest (not required to run the local HTML file).
 - `bookmarklet.txt` — copyable iPad bookmarklet.
 
 ## Hosting note
 
-The page loads the game script from the Supabase endpoint configured in `index.html`. GitHub Pages hosts the wrapper page; it does not host or replace the game backend.
+No website hosting is required for the Chromebook/laptop method. The page loads the game script from the Supabase endpoint configured in `index.html`; the HTML file does not contain the full game or work offline.
