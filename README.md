@@ -1,4 +1,4 @@
-# Chess
+# Chess.JS
 
 This repository provides two ways to open the Chess web app. Both load the game from the same hosted game script; the game itself is not copied into this repository.
 
@@ -27,10 +27,10 @@ The bookmarklet opens Chess in a new browser tab. It does not install an APK or 
 3. In Safari, open any ordinary webpage.
 4. Add that page to Bookmarks.
 5. Open the Bookmarks list, find the bookmark you just made, and choose **Edit**.
-6. Rename it **Chess**.
+6. Rename it **Chess.JS**.
 7. Replace the bookmark's web address/URL with the copied line beginning with `javascript:`.
 8. Save the bookmark.
-9. Visit a normal webpage and tap the **Chess** bookmark to launch the game.
+9. Visit a normal webpage and tap the **Chess.JS** bookmark to launch the game.
 
 If Safari blocks the new tab, allow pop-ups if that setting is available, then try again. School-managed iPads may block bookmarklets, pop-ups, or the hosted game script through device restrictions. Those restrictions can only be changed by the school's administrator.
 
