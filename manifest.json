@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Chess",
-  "short_name": "Chess",
-  "description": "Chess web app",
+  "name": "Chess.JS",
+  "short_name": "Chess.JS",
+  "description": "Chess.JS web app",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
