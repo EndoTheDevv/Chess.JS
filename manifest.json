@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "Chess",
+  "short_name": "Chess",
+  "description": "Chess web app",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0a1a",
+  "theme_color": "#0a0a1a"
+}
